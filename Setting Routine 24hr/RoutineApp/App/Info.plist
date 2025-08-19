@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Privacy - Background App Refresh Usage</key>
+	<string>&quot;실시간 루틴 업데이트를 위해 백그라운드 실행이 필요합니다&quot;</string>
+	<key>Privacy - Notification Usage Description</key>
+	<string>&quot;루틴 알림을 위해 알림 권한이 필요합니다&quot;
+</string>
+</dict>
+</plist>

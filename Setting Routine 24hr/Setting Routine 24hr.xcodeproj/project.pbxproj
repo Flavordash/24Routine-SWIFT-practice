@@ -1,0 +1,596 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		B24EE2F42E53F74500624A35 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B24EE2DE2E53F74300624A35 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B24EE2E52E53F74300624A35;
+			remoteInfo = "Setting Routine 24hr";
+		};
+		B24EE2FE2E53F74500624A35 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B24EE2DE2E53F74300624A35 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B24EE2E52E53F74300624A35;
+			remoteInfo = "Setting Routine 24hr";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B24EE32F2E53FA9C00624A35 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B24EE2E62E53F74400624A35 /* Setting Routine 24hr.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Setting Routine 24hr.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B24EE2F32E53F74500624A35 /* Setting Routine 24hrTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Setting Routine 24hrTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B24EE2FD2E53F74500624A35 /* Setting Routine 24hrUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Setting Routine 24hrUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B24EE3182E53FA9A00624A35 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		B24EE31A2E53FA9A00624A35 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		B24EE3C12E5403DE00624A35 /* Setting Routine 24hr.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Setting Routine 24hr.entitlements"; sourceTree = "<group>"; };
+		B24EE3C22E54045200624A35 /* RoutineWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RoutineWidgetExtension.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B24EE3C32E54078F00624A35 /* Exceptions for "RoutineApp" folder in "Setting Routine 24hr" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/Info.plist,
+			);
+			target = B24EE2E52E53F74300624A35 /* Setting Routine 24hr */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B24EE3302E53FAD100624A35 /* RoutineApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B24EE3C32E54078F00624A35 /* Exceptions for "RoutineApp" folder in "Setting Routine 24hr" target */,
+			);
+			path = RoutineApp;
+			sourceTree = "<group>";
+		};
+		B24EE3452E53FEEA00624A35 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B24EE2E32E53F74300624A35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B24EE2F02E53F74500624A35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B24EE2FA2E53F74500624A35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B24EE2DD2E53F74300624A35 = {
+			isa = PBXGroup;
+			children = (
+				B24EE3C22E54045200624A35 /* RoutineWidgetExtension.entitlements */,
+				B24EE3C12E5403DE00624A35 /* Setting Routine 24hr.entitlements */,
+				B24EE3452E53FEEA00624A35 /* Shared */,
+				B24EE3302E53FAD100624A35 /* RoutineApp */,
+				B24EE3172E53FA9A00624A35 /* Frameworks */,
+				B24EE2E72E53F74400624A35 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B24EE2E72E53F74400624A35 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B24EE2E62E53F74400624A35 /* Setting Routine 24hr.app */,
+				B24EE2F32E53F74500624A35 /* Setting Routine 24hrTests.xctest */,
+				B24EE2FD2E53F74500624A35 /* Setting Routine 24hrUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B24EE3172E53FA9A00624A35 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B24EE3182E53FA9A00624A35 /* WidgetKit.framework */,
+				B24EE31A2E53FA9A00624A35 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B24EE2E52E53F74300624A35 /* Setting Routine 24hr */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B24EE3072E53F74500624A35 /* Build configuration list for PBXNativeTarget "Setting Routine 24hr" */;
+			buildPhases = (
+				B24EE2E22E53F74300624A35 /* Sources */,
+				B24EE2E32E53F74300624A35 /* Frameworks */,
+				B24EE2E42E53F74300624A35 /* Resources */,
+				B24EE32F2E53FA9C00624A35 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B24EE3302E53FAD100624A35 /* RoutineApp */,
+			);
+			name = "Setting Routine 24hr";
+			packageProductDependencies = (
+			);
+			productName = "Setting Routine 24hr";
+			productReference = B24EE2E62E53F74400624A35 /* Setting Routine 24hr.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B24EE2F22E53F74500624A35 /* Setting Routine 24hrTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B24EE30A2E53F74500624A35 /* Build configuration list for PBXNativeTarget "Setting Routine 24hrTests" */;
+			buildPhases = (
+				B24EE2EF2E53F74500624A35 /* Sources */,
+				B24EE2F02E53F74500624A35 /* Frameworks */,
+				B24EE2F12E53F74500624A35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B24EE2F52E53F74500624A35 /* PBXTargetDependency */,
+			);
+			name = "Setting Routine 24hrTests";
+			packageProductDependencies = (
+			);
+			productName = "Setting Routine 24hrTests";
+			productReference = B24EE2F32E53F74500624A35 /* Setting Routine 24hrTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B24EE2FC2E53F74500624A35 /* Setting Routine 24hrUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B24EE30D2E53F74500624A35 /* Build configuration list for PBXNativeTarget "Setting Routine 24hrUITests" */;
+			buildPhases = (
+				B24EE2F92E53F74500624A35 /* Sources */,
+				B24EE2FA2E53F74500624A35 /* Frameworks */,
+				B24EE2FB2E53F74500624A35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B24EE2FF2E53F74500624A35 /* PBXTargetDependency */,
+			);
+			name = "Setting Routine 24hrUITests";
+			packageProductDependencies = (
+			);
+			productName = "Setting Routine 24hrUITests";
+			productReference = B24EE2FD2E53F74500624A35 /* Setting Routine 24hrUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B24EE2DE2E53F74300624A35 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					B24EE2E52E53F74300624A35 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					B24EE2F22E53F74500624A35 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = B24EE2E52E53F74300624A35;
+					};
+					B24EE2FC2E53F74500624A35 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = B24EE2E52E53F74300624A35;
+					};
+				};
+			};
+			buildConfigurationList = B24EE2E12E53F74300624A35 /* Build configuration list for PBXProject "Setting Routine 24hr" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B24EE2DD2E53F74300624A35;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B24EE2E72E53F74400624A35 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B24EE2E52E53F74300624A35 /* Setting Routine 24hr */,
+				B24EE2F22E53F74500624A35 /* Setting Routine 24hrTests */,
+				B24EE2FC2E53F74500624A35 /* Setting Routine 24hrUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B24EE2E42E53F74300624A35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B24EE2F12E53F74500624A35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B24EE2FB2E53F74500624A35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B24EE2E22E53F74300624A35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B24EE2EF2E53F74500624A35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B24EE2F92E53F74500624A35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B24EE2F52E53F74500624A35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B24EE2E52E53F74300624A35 /* Setting Routine 24hr */;
+			targetProxy = B24EE2F42E53F74500624A35 /* PBXContainerItemProxy */;
+		};
+		B24EE2FF2E53F74500624A35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B24EE2E52E53F74300624A35 /* Setting Routine 24hr */;
+			targetProxy = B24EE2FE2E53F74500624A35 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B24EE3052E53F74500624A35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 78X4R6RW6C;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B24EE3062E53F74500624A35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 78X4R6RW6C;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B24EE3082E53F74500624A35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Setting Routine 24hr.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78X4R6RW6C;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SKIIJUMP.Setting-Routine-24hr";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B24EE3092E53F74500624A35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Setting Routine 24hr.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78X4R6RW6C;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SKIIJUMP.Setting-Routine-24hr";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B24EE30B2E53F74500624A35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78X4R6RW6C;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SKIIJUMP.Setting-Routine-24hrTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Setting Routine 24hr.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Setting Routine 24hr";
+			};
+			name = Debug;
+		};
+		B24EE30C2E53F74500624A35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78X4R6RW6C;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SKIIJUMP.Setting-Routine-24hrTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Setting Routine 24hr.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Setting Routine 24hr";
+			};
+			name = Release;
+		};
+		B24EE30E2E53F74500624A35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78X4R6RW6C;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SKIIJUMP.Setting-Routine-24hrUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Setting Routine 24hr";
+			};
+			name = Debug;
+		};
+		B24EE30F2E53F74500624A35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78X4R6RW6C;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SKIIJUMP.Setting-Routine-24hrUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Setting Routine 24hr";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B24EE2E12E53F74300624A35 /* Build configuration list for PBXProject "Setting Routine 24hr" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B24EE3052E53F74500624A35 /* Debug */,
+				B24EE3062E53F74500624A35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B24EE3072E53F74500624A35 /* Build configuration list for PBXNativeTarget "Setting Routine 24hr" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B24EE3082E53F74500624A35 /* Debug */,
+				B24EE3092E53F74500624A35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B24EE30A2E53F74500624A35 /* Build configuration list for PBXNativeTarget "Setting Routine 24hrTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B24EE30B2E53F74500624A35 /* Debug */,
+				B24EE30C2E53F74500624A35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B24EE30D2E53F74500624A35 /* Build configuration list for PBXNativeTarget "Setting Routine 24hrUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B24EE30E2E53F74500624A35 /* Debug */,
+				B24EE30F2E53F74500624A35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B24EE2DE2E53F74300624A35 /* Project object */;
+}
